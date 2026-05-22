@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineFlix - Movie Recommender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=removeTopRated1" />
+</head>
+<body>
+  <div class="app-bg"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home">CINE<span>FLIX</span></a>
+    <nav class="navlinks">
+      <a href="#home">Trang chủ</a>
+      <a href="#featured">Nổi bật</a>
+      <a href="#popular">Đang hot</a>
+    </nav>
+    <div class="top-actions">
+      <div class="autocomplete-wrap compact">
+        <input id="globalSearch" class="top-search" placeholder="Tìm tên, thể loại, năm..." autocomplete="off" />
+        <div id="globalSuggest" class="suggest-panel"></div>
+      </div>
+      <button id="refreshBtn" class="icon-btn" title="Tải lại">↻</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="homePage">
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="eyebrow">MovieLens Cinema</div>
+          <h1 id="heroTitle">Đang tải phim...</h1>
+          <p id="heroText">Khám phá những bộ phim nổi bật và nhận gợi ý cá nhân hóa dựa trên phim bạn quan tâm.</p>
+          <div class="hero-meta" id="heroMeta"></div>
+          <div class="hero-actions">
+            <button class="primary-btn" id="heroDetailBtn">▶ Xem chi tiết</button>
+            <button class="secondary-btn" id="heroRecommendBtn">＋ Gợi ý phim liên quan</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="genre-browser" id="discover">
+        <div class="section-title-row genre-browser-head">
+          <div>
+            <h2>Khám phá phim theo thể loại</h2>
+          </div>
+          <button id="clearGenresBtn" class="clear-genre-btn" type="button">Xóa lọc</button>
+        </div>
+        <div id="genreFilterChips" class="genre-filter-chips genre-filter-chips-large">
+          <div class="loading compact-loading">Đang tải thể loại...</div>
+        </div>
+      </section>
+
+      <section class="section genre-results-section" id="genreResultsSection" style="display:none">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Filtered</p>
+            <h2 id="genreResultsTitle">Phim theo thể loại</h2>
+          </div>
+          <span id="genreResultsCount" class="soft-badge">Đang lọc...</span>
+        </div>
+        <div id="genreResultsGrid" class="featured-grid"></div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2>🔥 Phim nổi bật</h2>
+          </div>
+          <button class="link-btn" data-scroll="#popular">Xem thêm</button>
+        </div>
+        <div id="featuredGrid" class="featured-grid"></div>
+      </section>
+
+      <section class="section" id="popular">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Popular</p>
+            <h2>Đang được yêu thích</h2>
+          </div>
+        </div>
+        <div id="popularRow" class="movie-row"></div>
+      </section>
+    </div>
+
+    <div id="detailPage" class="detail-page" style="display:none">
+      <button id="backHomeBtn" class="back-btn">← Quay lại trang chủ</button>
+
+      <section class="detail-hero" id="detailHero">
+        <div class="detail-shade"></div>
+        <div id="detailPoster" class="detail-poster"></div>
+        <div class="detail-info">
+          <div class="eyebrow">Movie Detail</div>
+          <h1 id="detailTitle"></h1>
+          <div id="detailMeta" class="detail-meta"></div>
+          <p id="detailOverview" class="detail-overview"></p>
+          <div id="detailGenres" class="genre-list"></div>
+        </div>
+      </section>
+
+      <section class="section recommendation-section">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Based on content</p>
+            <h2>🎬 Phim tương tự</h2>
+          </div>
+          <span class="soft-badge">Dựa trên thể loại, tag, tiêu đề, năm phát hành</span>
+        </div>
+        <div id="contentRecommendRow" class="movie-row"></div>
+      </section>
+
+      <section class="section recommendation-section">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow">Viewers also liked</p>
+            <h2>👥 Người xem cũng thích</h2>
+          </div>
+          <span class="soft-badge">Dựa trên rating của người dùng MovieLens</span>
+        </div>
+        <div id="collabRecommendRow" class="movie-row"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js?v=removeTopRated1"></script>
+</body>
+</html>

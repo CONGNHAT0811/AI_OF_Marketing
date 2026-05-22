@@ -1,0 +1,611 @@
+﻿userid,gender,age,occupation,zip-code
+1,F,35,Clerical/Admin,Unknown
+2,M,56,Self-Employed,70072
+3,M,25,Scientist,55117
+4,M,45,Executive/Managerial,02460
+5,M,25,Writer,55455
+6,F,50,Homemaker,55117
+7,M,35,Academic/Educator,06810
+8,M,25,Programmer,11413
+9,M,25,Technician/Engineer,61614
+10,F,35,Academic/Educator,95370
+11,F,25,Academic/Educator,04093
+12,M,25,Programmer,32793
+13,M,45,Academic/Educator,93304
+14,M,35,Other,60126
+15,M,25,Executive/Managerial,22903
+16,F,35,Other,20670
+17,M,50,Academic/Educator,95350
+18,F,18,Clerical/Admin,95825
+19,M,1,K-12 Student,48073
+20,M,25,Sales/Marketing,55113
+21,M,18,Self-Employed,99353
+22,M,18,Scientist,53706
+23,M,35,Other,90049
+24,F,25,Executive/Managerial,10023
+25,M,18,College/Grad Student,01609
+26,M,25,Executive/Managerial,23112
+27,M,25,Lawyer,19130
+28,F,25,Academic/Educator,14607
+29,M,35,Executive/Managerial,33407
+30,F,35,Executive/Managerial,19143
+31,M,56,Executive/Managerial,06840
+32,F,25,Other,19355
+33,M,45,Clerical/Admin,55421
+34,F,18,Other,02135
+35,M,45,Academic/Educator,02482
+36,M,25,Clerical/Admin,94123
+37,F,25,Homemaker,66212
+38,F,18,College/Grad Student,02215
+39,M,18,College/Grad Student,61820
+40,M,45,Other,10543
+41,F,18,College/Grad Student,15116
+42,M,25,Farmer,24502
+43,M,25,Programmer,60614
+44,M,45,Technician/Engineer,98052
+45,F,45,Self-Employed,94110
+46,M,18,Unemployed,75602
+47,M,18,College/Grad Student,94305
+48,M,25,College/Grad Student,92107
+49,M,18,Programmer,77084
+50,F,25,Artist,98133
+51,F,1,K-12 Student,10562
+52,M,18,College/Grad Student,72212
+53,M,25,Other,96931
+54,M,50,Academic/Educator,56723
+55,F,35,Programmer,55303
+56,M,35,Writer,60440
+57,M,18,Unemployed,30350
+58,M,25,Artist,30303
+59,F,50,Academic/Educator,55413
+60,M,50,Academic/Educator,72118
+61,M,25,Technician/Engineer,95122
+62,F,35,Clerical/Admin,98105
+63,M,18,College/Grad Student,54902
+64,M,18,Academic/Educator,53706
+65,M,35,Programmer,55803
+66,M,25,Tradesman/Craftsman,57706
+67,F,50,Customer Service,60181
+68,M,18,College/Grad Student,53706
+69,F,25,Academic/Educator,02143
+70,M,18,College/Grad Student,53703
+71,M,25,Sales/Marketing,95008
+72,F,45,Other,55122
+73,M,18,College/Grad Student,53706
+74,M,35,Sales/Marketing,94530
+75,F,1,K-12 Student,01748
+76,M,35,Executive/Managerial,55413
+77,M,18,College/Grad Student,15321
+78,F,45,Academic/Educator,98029
+79,F,45,Other,98103
+80,M,56,Academic/Educator,49327
+81,F,25,Other,60640
+82,M,25,Technician/Engineer,48380
+83,F,25,Artist,94609
+84,M,18,College/Grad Student,53140
+85,M,18,College/Grad Student,94945
+86,F,1,K-12 Student,54467
+87,M,25,Sales/Marketing,48360
+88,F,45,Academic/Educator,02476
+89,F,56,Homemaker,85749
+90,M,56,Retired,85749
+91,M,35,Executive/Managerial,07650
+92,F,18,College/Grad Student,44243
+93,M,25,Technician/Engineer,95825
+94,M,25,Technician/Engineer,28601
+95,M,45,Other,98201
+96,F,25,Self-Employed,78028
+97,F,35,Clerical/Admin,66210
+98,F,35,Executive/Managerial,33547
+99,F,1,K-12 Student,19390
+100,M,35,Technician/Engineer,95401
+101,F,18,Clerical/Admin,33314
+102,M,35,Unemployed,20871
+103,M,45,Executive/Managerial,92104
+104,M,25,Programmer,00926
+105,M,45,Programmer,90277
+106,F,35,Lawyer,79101
+107,M,45,Tradesman/Craftsman,63129
+108,M,25,Programmer,30316
+109,M,45,Scientist,92028
+110,M,25,Artist,90803
+111,M,35,Scientist,55416
+112,M,25,Self-Employed,97209
+113,M,18,Programmer,37032
+114,F,25,Artist,83712
+115,M,25,Technician/Engineer,28083
+116,M,25,Technician/Engineer,55744
+117,M,25,Technician/Engineer,33314
+118,M,35,Technician/Engineer,22315
+119,F,1,K-12 Student,77515
+120,M,25,Lawyer,27106
+121,M,35,Executive/Managerial,75229
+122,F,18,College/Grad Student,94305
+123,M,35,Homemaker,67208
+124,M,56,Executive/Managerial,91356
+125,M,45,Sales/Marketing,01701
+126,M,18,Homemaker,98117
+127,F,45,Clerical/Admin,01770
+128,M,56,Doctor/Health Care,37922
+129,M,25,Lawyer,20164
+130,M,35,Technician/Engineer,50021
+131,M,18,College/Grad Student,06520
+132,M,25,Technician/Engineer,99709
+133,F,25,Other,55071
+134,M,25,Other,66212
+135,M,18,College/Grad Student,20006
+136,M,18,Artist,21202
+137,F,45,Doctor/Health Care,78758
+138,M,18,Writer,22203
+139,F,25,Writer,45409
+140,F,35,Academic/Educator,55107
+141,M,35,Retired,62035
+142,M,25,Executive/Managerial,10011
+143,M,18,Clerical/Admin,64043
+144,M,25,Technician/Engineer,29401
+145,M,18,College/Grad Student,19081
+146,F,35,Writer,10954
+147,M,18,College/Grad Student,91360
+148,M,50,Technician/Engineer,57747
+149,M,25,Academic/Educator,29205
+150,M,35,Executive/Managerial,98144
+151,F,25,Writer,85013
+152,M,18,College/Grad Student,48104
+153,M,1,K-12 Student,51537
+154,M,50,Writer,94530
+155,M,35,Programmer,07470
+156,F,45,Executive/Managerial,14519
+157,M,35,Self-Employed,12866
+158,M,56,Executive/Managerial,28754
+159,F,45,Other,37922
+160,M,35,Executive/Managerial,13021
+161,M,45,Self-Employed,98107-2117
+162,F,18,College/Grad Student,93117
+163,M,18,College/Grad Student,85013
+164,F,56,Retired,94566
+165,M,18,Self-Employed,98502
+166,M,18,College/Grad Student,92802
+167,F,25,Lawyer,10022
+168,F,50,Other,46970
+169,M,25,Executive/Managerial,55439
+170,M,25,Lawyer,07002
+171,F,50,Technician/Engineer,55441
+172,M,25,Clerical/Admin,07661
+173,M,25,Other,45237
+174,M,25,Self-Employed,21203
+175,F,25,Artist,95123
+176,F,18,Clerical/Admin,55016
+177,M,50,Academic/Educator,54016
+178,M,56,Technician/Engineer,53705
+179,M,25,Other,02135
+180,M,45,Programmer,01603
+181,M,18,Technician/Engineer,33186
+182,M,18,College/Grad Student,03052
+183,F,45,Academic/Educator,55407
+184,F,25,Other,19001
+185,M,45,Other,14468
+186,M,18,Customer Service,91767
+187,F,45,Academic/Educator,94061
+188,M,56,Self-Employed,79930
+189,M,18,Other,60076
+190,M,25,Technician/Engineer,55125
+191,M,18,College/Grad Student,04915
+192,M,18,Academic/Educator,10977
+193,F,45,Scientist,44106
+194,F,1,K-12 Student,29146
+195,M,25,Programmer,10458
+196,F,35,Homemaker,94587
+197,M,18,Sales/Marketing,10023
+198,M,25,Programmer,55108
+199,M,18,College/Grad Student,83706
+200,F,18,College/Grad Student,84321
+201,F,35,Artist,55117
+202,M,18,College/Grad Student,53706
+203,F,18,College/Grad Student,53715
+204,M,25,Executive/Managerial,92123
+205,M,35,Programmer,97333
+206,M,25,Technician/Engineer,20194
+207,M,25,Programmer,94115
+208,M,35,Technician/Engineer,55432
+209,M,35,Academic/Educator,90048
+210,F,1,K-12 Student,25801
+211,M,45,Technician/Engineer,90620
+212,M,25,Self-Employed,53714
+213,F,18,College/Grad Student,01609
+214,M,18,Writer,80218
+215,M,35,Sales/Marketing,92075
+216,M,45,Retired,52761
+217,M,18,College/Grad Student,22903
+218,M,35,Sales/Marketing,95822
+219,F,25,College/Grad Student,55113
+220,M,25,Programmer,22903
+221,F,25,Other,94063
+222,M,25,Academic/Educator,55116
+223,M,25,Technician/Engineer,28262
+224,F,18,College/Grad Student,14850
+225,M,25,Executive/Managerial,11215
+226,M,35,Academic/Educator,94518
+227,M,35,Writer,90291
+228,M,25,Scientist,55455
+229,M,18,K-12 Student,04576
+230,M,45,Academic/Educator,43210
+231,M,25,Clerical/Admin,55455
+232,M,25,Writer,55408
+233,F,45,Writer,37919-4204
+234,M,35,Executive/Managerial,39652
+235,M,25,Other,98153
+236,M,25,Customer Service,55126
+237,M,25,Doctor/Health Care,46835
+238,F,50,Executive/Managerial,90291
+239,M,18,Unemployed,94618
+240,M,50,Technician/Engineer,55113
+241,M,35,Writer,55121
+242,F,18,College/Grad Student,53706
+243,M,25,Self-Employed,11576
+244,M,50,Executive/Managerial,19072
+245,M,35,Self-Employed,66046
+246,F,18,College/Grad Student,60625
+247,M,25,Technician/Engineer,94404
+248,M,18,Technician/Engineer,72703
+249,F,18,Sales/Marketing,48126
+250,M,35,Self-Employed,11229
+251,M,56,Technician/Engineer,55105
+252,M,25,Programmer,94112
+253,F,25,Lawyer,97370
+254,M,35,Technician/Engineer,49015
+255,M,35,Other,85310
+256,M,45,Self-Employed,55076
+257,M,18,Tradesman/Craftsman,55113
+258,M,25,Executive/Managerial,55436
+259,M,25,Academic/Educator,60615
+260,M,18,Unemployed,98126
+261,M,25,Writer,75801
+262,F,25,Academic/Educator,68503
+263,F,25,Executive/Managerial,22304
+264,M,35,Other,20755
+265,F,35,Executive/Managerial,55116
+266,M,35,Lawyer,75229
+267,M,45,Programmer,55001
+268,F,18,Programmer,29708
+269,M,25,Artist,55408
+270,M,50,Sales/Marketing,55414
+271,M,18,College/Grad Student,48202
+272,M,18,Other,80302
+273,M,18,College/Grad Student,55427
+274,M,18,College/Grad Student,55455
+275,M,25,Other,48162
+276,M,45,Self-Employed,01982
+277,F,35,Academic/Educator,98126
+278,M,45,Tradesman/Craftsman,60482
+279,M,25,Sales/Marketing,91214
+280,M,50,Executive/Managerial,19118
+281,F,35,Other,94117
+282,M,25,Technician/Engineer,94401
+283,M,25,Other,10003
+284,M,25,Programmer,91910
+285,F,35,Other,94109
+286,M,25,Academic/Educator,54601
+287,M,50,Retired,94706
+288,F,25,Programmer,97119
+289,F,25,Other,11801
+290,F,25,Writer,94591
+291,M,35,Programmer,55110
+292,M,35,Executive/Managerial,19406
+293,M,56,Academic/Educator,55337-4056
+294,F,45,Homemaker,43147
+295,M,18,Other,80203
+296,M,50,Customer Service,89432
+297,M,18,Artist,97211
+298,F,18,College/Grad Student,19010
+299,M,25,Programmer,97370
+300,M,25,Executive/Managerial,78664
+301,M,18,College/Grad Student,61820
+302,M,18,College/Grad Student,04901
+303,M,25,Executive/Managerial,20006
+304,M,25,Other,55414
+305,F,18,Other,55414
+306,M,18,Other,53051
+307,M,50,Self-Employed,90027
+308,M,25,Artist,10025
+309,M,25,College/Grad Student,16801
+310,F,18,College/Grad Student,31207
+311,M,18,College/Grad Student,31201
+312,F,50,Artist,22207
+313,F,18,College/Grad Student,02138
+314,F,56,Homemaker,46911
+315,F,56,Academic/Educator,55105
+316,M,56,Retired,90740
+317,M,35,Executive/Managerial,38555
+318,F,56,Retired,55104
+319,F,50,Doctor/Health Care,33436
+320,M,35,Doctor/Health Care,99516
+321,M,18,College/Grad Student,55128
+322,M,56,Technician/Engineer,55117
+323,M,45,Programmer,53716
+324,M,35,Technician/Engineer,55106
+325,F,50,Clerical/Admin,55112
+326,M,50,Lawyer,25302
+327,M,35,Tradesman/Craftsman,55448
+328,M,35,Programmer,80401
+329,M,35,Executive/Managerial,02115
+330,M,56,Executive/Managerial,92065
+331,M,25,Executive/Managerial,55902
+332,M,50,Academic/Educator,55109
+333,M,35,Artist,55410
+334,F,56,Artist,55113
+335,M,35,Tradesman/Craftsman,55434
+336,M,18,Other,98765
+337,M,18,Unemployed,80205
+338,M,35,Executive/Managerial,55116
+339,M,50,Executive/Managerial,80207
+340,F,25,Clerical/Admin,28001
+341,F,56,Retired,92119
+342,M,18,Programmer,55076
+343,F,35,Clerical/Admin,55127
+344,M,35,Sales/Marketing,75034
+345,M,25,Programmer,94114
+346,F,25,Other,55110
+347,F,56,Academic/Educator,55305
+348,M,50,Executive/Managerial,55110
+349,M,1,K-12 Student,08035
+350,M,45,Writer,08035
+351,M,18,College/Grad Student,55105
+352,M,18,College/Grad Student,60115
+353,F,35,Executive/Managerial,92625
+354,M,35,Academic/Educator,55117
+355,M,18,Clerical/Admin,55107
+356,M,56,Writer,55101
+357,M,18,Other,98103
+358,F,56,Academic/Educator,20815
+359,M,25,Technician/Engineer,55128
+360,M,35,Technician/Engineer,28208
+361,F,25,Sales/Marketing,94115
+362,M,35,Writer,55407
+363,M,18,K-12 Student,55419
+364,F,35,Academic/Educator,46815
+365,F,18,College/Grad Student,02138
+366,M,50,Scientist,55126
+367,M,50,Programmer,55421
+368,M,25,Other,90293
+369,M,35,Academic/Educator,55110
+370,M,18,Technician/Engineer,22304
+371,M,18,College/Grad Student,02141
+372,F,18,College/Grad Student,72227
+373,F,25,Artist,55347
+374,F,35,Sales/Marketing,55346
+375,M,25,Artist,55106
+376,M,35,Academic/Educator,80026
+377,M,25,Technician/Engineer,55418
+378,F,18,Other,55105
+379,F,35,Academic/Educator,54822
+380,M,25,Artist,92024
+381,M,35,Technician/Engineer,89015
+382,F,35,Writer,66205
+383,F,25,Executive/Managerial,78757
+384,M,25,Lawyer,55075
+385,M,25,Doctor/Health Care,68131
+386,M,25,Other,55408
+387,F,35,Executive/Managerial,55111
+388,F,25,Other,10021
+389,M,25,Doctor/Health Care,68128
+390,M,25,College/Grad Student,55405
+391,M,45,Lawyer,22122
+392,M,18,Executive/Managerial,20037
+393,M,35,Technician/Engineer,55402
+394,M,18,Other,55013
+395,M,18,Customer Service,55104
+396,M,25,Academic/Educator,56187
+397,M,35,Technician/Engineer,22124
+398,M,25,Technician/Engineer,55454
+399,F,35,Doctor/Health Care,55128
+400,F,18,Clerical/Admin,55422
+401,M,18,Other,55129
+402,M,25,Lawyer,55427
+403,M,18,College/Grad Student,02138
+404,M,18,College/Grad Student,10128
+405,M,56,Academic/Educator,13077
+406,M,25,Writer,55105
+407,M,18,Technician/Engineer,89503
+408,M,25,Lawyer,02143
+409,M,18,Programmer,55122
+410,F,25,Academic/Educator,55417
+411,F,45,Academic/Educator,43214
+412,M,35,Scientist,55117
+413,M,25,Lawyer,55409
+414,M,25,Other,55317
+415,F,35,Other,55406
+416,M,45,Sales/Marketing,55076
+417,F,25,Other,50613
+418,F,25,Clerical/Admin,54016
+419,M,18,Clerical/Admin,55422
+420,M,35,Academic/Educator,55406
+421,F,45,Clerical/Admin,55125
+422,M,56,Technician/Engineer,55104
+423,M,18,College/Grad Student,55455
+424,M,25,Technician/Engineer,55112
+425,M,25,Programmer,55303
+426,M,18,College/Grad Student,55455
+427,M,35,Programmer,55104
+428,F,18,College/Grad Student,55455
+429,M,18,Other,54901
+430,F,18,K-12 Student,55306
+431,M,18,K-12 Student,55303
+432,M,45,Self-Employed,55306
+433,M,50,Doctor/Health Care,55115
+434,F,45,Clerical/Admin,98155
+435,M,25,Executive/Managerial,55125
+436,M,18,College/Grad Student,43023
+437,M,35,Technician/Engineer,55030
+438,M,18,Lawyer,53705
+439,M,35,Sales/Marketing,55129
+440,M,56,Academic/Educator,32940
+441,M,35,Academic/Educator,55127
+442,M,25,Academic/Educator,55105
+443,M,25,Clerical/Admin,55421
+444,M,56,Other,55108
+445,M,45,Programmer,55117
+446,F,50,Other,55042
+447,F,45,Lawyer,55105
+448,M,25,Technician/Engineer,80123
+449,M,25,Executive/Managerial,85037
+450,M,45,Academic/Educator,24523
+451,M,56,Retired,54720
+452,M,50,Technician/Engineer,55117
+453,M,18,College/Grad Student,55102
+454,M,25,Writer,55092
+455,F,35,Artist,55113
+456,M,35,Other,55105
+457,M,18,College/Grad Student,54703
+458,M,50,Self-Employed,55405-2546
+459,F,18,College/Grad Student,55105
+460,M,45,Tradesman/Craftsman,55313
+461,M,50,Executive/Managerial,55075
+462,M,18,Self-Employed,55416
+463,M,25,Executive/Managerial,55105
+464,F,18,College/Grad Student,55455
+465,M,18,Unemployed,94523
+466,M,25,Customer Service,55405
+467,F,35,Clerical/Admin,55075
+468,F,1,K-12 Student,55082
+469,M,35,Doctor/Health Care,55122
+470,F,1,K-12 Student,55068
+471,M,35,Executive/Managerial,08904
+472,M,35,Other,55418
+473,F,18,College/Grad Student,55112
+474,M,25,Technician/Engineer,92126
+475,F,25,Artist,55421
+476,M,35,Other,55127
+477,M,35,Sales/Marketing,55410
+478,M,50,Self-Employed,55113
+479,M,25,Programmer,55042
+480,F,18,College/Grad Student,55422
+481,M,45,Executive/Managerial,55115
+482,M,25,Sales/Marketing,55305
+483,M,18,Programmer,55105
+484,F,1,K-12 Student,55104
+485,M,56,Executive/Managerial,55042
+486,M,56,Other,91367
+487,F,35,Technician/Engineer,55082
+488,M,25,Programmer,55107
+489,M,18,College/Grad Student,55455
+490,M,1,K-12 Student,55345
+491,M,18,College/Grad Student,56043
+492,M,25,Programmer,55112
+493,M,50,Executive/Managerial,55016
+494,F,35,Other,17870
+495,M,18,K-12 Student,55421
+496,M,18,College/Grad Student,55455
+497,F,25,Technician/Engineer,55412
+498,M,35,Technician/Engineer,55113
+499,F,25,Academic/Educator,55108
+500,F,18,Artist,55105
+501,M,25,Artist,55372
+502,M,35,Doctor/Health Care,55126
+503,M,35,Lawyer,73120
+504,M,25,Artist,17003
+505,M,35,Technician/Engineer,37815
+506,M,25,Self-Employed,55103-1006
+507,F,25,Other,55405
+508,M,25,Programmer,55418
+509,M,25,Artist,55125
+510,M,18,Programmer,55109
+511,F,45,College/Grad Student,15232
+512,M,35,Other,55379
+513,M,25,Other,55119
+514,M,25,Artist,55113
+515,M,25,Academic/Educator,55406
+516,F,56,Sales/Marketing,55033
+517,F,25,Sales/Marketing,55408
+518,F,35,Programmer,75240
+519,F,35,Sales/Marketing,55038
+520,F,35,Writer,55104
+521,M,56,Executive/Managerial,55105
+522,M,25,Programmer,55124
+523,M,50,Executive/Managerial,55105
+524,M,18,Other,91320
+525,M,35,Doctor/Health Care,19027
+526,M,45,Technician/Engineer,94806
+527,F,25,Artist,11201
+528,F,18,Technician/Engineer,83843
+529,M,35,Programmer,92009
+530,M,25,Artist,10019
+531,F,18,Sales/Marketing,22206
+532,M,25,Executive/Managerial,94301
+533,M,25,Programmer,27514
+534,M,25,Scientist,55902
+535,M,35,Doctor/Health Care,95370
+536,M,25,Writer,01267
+537,M,45,Sales/Marketing,07704
+538,M,56,Self-Employed,95407
+539,M,25,Artist,55103
+540,M,18,Academic/Educator,15213
+541,F,18,College/Grad Student,5849574
+542,M,18,College/Grad Student,78705
+543,M,25,Customer Service,55057
+544,M,35,Programmer,94538
+545,M,35,Technician/Engineer,01890
+546,F,25,Other,37211
+547,M,35,Programmer,76109
+548,F,35,Self-Employed,96860
+549,M,25,Doctor/Health Care,53217
+550,M,45,Farmer,21559
+551,M,35,Writer,55116
+552,M,50,Tradesman/Craftsman,23456
+553,M,25,Artist,94131
+554,M,25,Programmer,94086
+555,M,18,College/Grad Student,53213
+556,F,25,Homemaker,37221
+557,M,56,Academic/Educator,30030
+558,M,35,Writer,55108
+559,F,25,Executive/Managerial,60422
+560,M,45,Scientist,81335
+561,F,18,Sales/Marketing,64060
+562,M,35,Writer,48083
+563,M,25,College/Grad Student,53703
+564,M,45,Academic/Educator,49419
+565,M,25,Self-Employed,45242
+566,M,25,Technician/Engineer,92122
+567,M,35,Writer,52570-9634
+568,F,50,Technician/Engineer,19716
+569,F,18,College/Grad Student,97339
+570,M,25,College/Grad Student,33314
+571,M,50,Customer Service,95401
+572,M,18,College/Grad Student,61801
+573,F,35,Artist,98119
+574,M,25,Unemployed,90214
+575,M,25,Programmer,92130
+576,F,45,Scientist,20910
+577,M,35,Other,02115
+578,M,18,Technician/Engineer,90064
+579,M,25,Customer Service,32839
+580,M,1,K-12 Student,08534
+581,M,50,Sales/Marketing,73543
+582,M,18,College/Grad Student,67042
+583,F,25,Other,48067
+584,F,25,Other,94403
+585,M,18,Academic/Educator,53703
+586,M,35,Sales/Marketing,53092
+587,M,25,Writer,92649
+588,F,25,Lawyer,23220
+589,M,18,Artist,90210
+590,F,35,Doctor/Health Care,98032
+591,M,25,Other,76201
+592,M,18,Other,92103
+593,F,50,Academic/Educator,91711
+594,F,56,Retired,60076
+595,M,25,Executive/Managerial,10019
+596,F,25,Academic/Educator,01950
+597,M,35,Programmer,80206
+598,M,35,Executive/Managerial,95476
+599,M,50,Doctor/Health Care,53711
+600,M,35,Technician/Engineer,66209
+601,F,18,Writer,06320
+602,F,56,Doctor/Health Care,14612
+603,F,25,Doctor/Health Care,32256
+604,M,45,Technician/Engineer,32256
+605,F,18,College/Grad Student,44425
+606,F,1,K-12 Student,49507
+607,M,25,Other,43614
+608,M,18,College/Grad Student,18011
+609,M,25,Executive/Managerial,10012
+610,M,25,College/Grad Student,77025
